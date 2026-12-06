@@ -20,7 +20,8 @@
     "dev": "tsup --watch",
     "test": "vitest run",
     "test:watch": "vitest",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "pack:all": "repomix . -o repomix-music-theory.xml"
   },
   "dependencies": {
     "tonal": "^5.0.3"
